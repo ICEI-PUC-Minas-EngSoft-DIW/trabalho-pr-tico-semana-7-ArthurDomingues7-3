@@ -4,13 +4,12 @@ Nessa atividade, vamos dar os primeiros passos com JavaScript, praticando com a 
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
+- Nome:Arthur Willian Goncalves Domingues
+- Matricula: 1662628
 
 ## Print do console do navegador
 
-<<  COLOQUE A IMAGEM AQUI >>
-
+![atividade7](public/imagem/atividade7.png)
 
 
 (*) Utilize as ferramentas do desenvolvedor do seu navegador para colocar no modo reponsivo, escolha um celular qualquer e recarregue a página antes de tirar o print. 
